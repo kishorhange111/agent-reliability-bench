@@ -2,8 +2,8 @@
 
 [![CI](https://github.com/kishorhange111/agent-reliability-bench/actions/workflows/ci.yml/badge.svg)](https://github.com/kishorhange111/agent-reliability-bench/actions/workflows/ci.yml)
 
-A stateful tool-use benchmark for customer-facing LLM agents, built around the questions a
-forward-deployed engineer gets asked before an agent goes live:
+A stateful tool-use benchmark for customer-facing LLM agents, built around the questions an
+AI engineer gets asked before an agent goes live:
 
 1. **Does it do the right thing to the system of record?** — graded on the *final database
    state*, not on the transcript.
